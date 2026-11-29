@@ -1,0 +1,16 @@
+SECOM STATISTICAL ROBUSTNESS & SENSITIVITY REPORT
+Student: Mendoza (TUPM-26-1250)
+Random Seed: 261250 | Bootstrap Repetitions: 200
+Selected Features: Feature_095, Feature_460, Feature_358, Feature_001, Feature_007
+
+Largest Change in Mean Difference: 0.0274
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+Reproducibility Verified: True
+
+Interpretation Summary:
+- Available-case analysis uses only observed measurements per feature, whereas full-dataset
+  median imputation fills missing entries with global medians, shrinking group variance and
+  pulling Fail-Pass mean differences toward zero when missingness is high.
+- Stratified bootstrap 95% confidence intervals quantify sampling uncertainty within Pass
+  and Fail cohorts independently.
