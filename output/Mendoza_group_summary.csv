@@ -1,0 +1,5 @@
+,Row_Mean,Row_Mean,Row_Mean,Row_SD,Row_SD,Row_SD,Row_Max,Row_Max,Row_Max
+,count,mean,std,count,mean,std,count,mean,std
+Outcome,,,,,,,,,
+Fail,104,108.4583,23.9814,104,746.6685,173.1874,104,10181.7339,3037.8089
+Pass,1463,107.983,26.7666,1463,776.0717,229.3515,1463,10836.8529,4281.1825
